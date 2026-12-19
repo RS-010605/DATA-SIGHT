@@ -1,5 +1,11 @@
+<<<<<<< HEAD
 streamlit
 pandas
 numpy
 plotly
+=======
+streamlit
+pandas
+plotly
+>>>>>>> origin/main
 scikit-learn
